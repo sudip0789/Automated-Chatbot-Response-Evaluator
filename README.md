@@ -59,5 +59,7 @@ Update the SPREADSHEET_NAME_PREFIX and column name constants to match your setup
 
 Store your OpenAI API key securely in the script's Project Settings > Script Properties.
 
+Link your Google Cloud Project by copying the project number in settings and enable the Google Sheets API and Google Drive API to grant the script necessary permissions.
+
 Trigger: Set up a monthly time-driven trigger to run the main function automatically.
 
